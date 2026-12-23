@@ -1,22 +1,38 @@
-# Bivas Biswas
+# Bibhash Biswas
 
-Software engineering, applied AI, visual computing, and quantitative research.
+### Building at the intersection of AI, software engineering and financial markets.
 
-## 🧭 Current work
+Agentic AI · Applied Machine Learning · Quantitative Finance · Open Source
 
-| Project | Focus | Access |
-| --- | --- | --- |
-| [AskNaksha](https://asknaksha.com) | Financial research platform, built in the private `yfinance` codebase | Public website; private source |
-| Cipher | Trading-system engineering and research | Private source |
+I'm an independent product builder and software architect with over 25 years of engineering experience, from flight-critical aerospace systems to enterprise cloud platforms and production AI.
 
-## 🛠 Selected public projects
+Today I build agentic systems that perform useful work with measurable outcomes, deterministic safeguards and human oversight.
 
-- [MedGuard AI](https://github.com/bivasb/medguard-ai): medication safety and clinical decision support prototype.
-- [Pairs Trader](https://github.com/bivasb/pairs-trader): educational statistical arbitrage and machine-learning experiments.
-- [Content Generator](https://github.com/bivasb/content-generator): research and scheduled LinkedIn content workflows.
-- [Discord Automation for Muse](https://github.com/bivasb/discord-automation-for-muse): local Chrome extension relaying Discord text to a selected Muse chat.
-- [Codebase Time Machine](https://github.com/bivasb/codebase_time_machine): Git history exploration with interactive timelines and AI-assisted analysis.
+## Featured project
 
-## Approach
+### [Discord to AI Agent](https://github.com/bivasb/discord-automation-for-muse)
 
-Build working systems, make their behavior inspectable, and document the limits alongside the results.
+An open-source Chrome extension connecting Discord messages to AI agents, starting with Muse.
+
+[![Message routing workflow](https://raw.githubusercontent.com/bivasb/discord-automation-for-muse/main/assets/workflow.svg)](https://github.com/bivasb/discord-automation-for-muse)
+
+## Current interests
+
+- Agentic AI: MCP, A2A, LangGraph, retrieval, evaluation and human review.
+- Quantitative finance: options analytics, neural networks, backtesting and risk-controlled trading workflows.
+- AI economics: model selection, cost efficiency and production architecture.
+
+## Engineering experience
+
+- Reduced manual review by 24–32 hours per production project using an AI-powered pronunciation pipeline.
+- Curated approximately 10,000 AI training examples.
+- Built retrieval systems for scripts and government RFPs.
+- Designed and operated cloud platforms and flight-critical software.
+
+## Writing and mentoring
+
+Author of *The Clear Codebase: Designing Software for AI Agents*, a forthcoming chapter from Bentham Science Publishers.
+
+Certified SCORE business mentor. M.S. in Computer Science, Arizona State University.
+
+[AskNaksha](https://asknaksha.com) · [LinkedIn](https://linkedin.com/in/bivasbiswas) · [X](https://x.com/asknaksha)
