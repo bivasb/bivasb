@@ -10,6 +10,27 @@ Throughout my career, I've worked at the frontier of emerging technology, turnin
 
 Today I build agentic systems that perform useful work with measurable outcomes, deterministic safeguards and human oversight.
 
+### Selected client & project experience
+
+<p>
+<img alt="Apple" src="https://img.shields.io/badge/Apple-000000?style=flat-square&logo=apple&logoColor=white" />
+<img alt="Boeing" src="https://img.shields.io/badge/Boeing-1D439C?style=flat-square&logo=boeing&logoColor=white" />
+<img alt="Microsoft" src="https://img.shields.io/badge/Microsoft-555555?style=flat-square&logo=microsoft&logoColor=white" />
+<img alt="Shell" src="https://img.shields.io/badge/Shell-B47700?style=flat-square&logo=shell&logoColor=white" />
+<img alt="Google" src="https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white" />
+<img alt="Mattel" src="https://img.shields.io/badge/Mattel-D71920?style=flat-square" />
+<img alt="T-Mobile" src="https://img.shields.io/badge/T--Mobile-E20074?style=flat-square&logo=tmobile&logoColor=white" />
+<br />
+<img alt="ESPN" src="https://img.shields.io/badge/ESPN-D00000?style=flat-square" />
+<img alt="GE" src="https://img.shields.io/badge/GE-005EB8?style=flat-square" />
+<img alt="Sanofi" src="https://img.shields.io/badge/Sanofi-6534A4?style=flat-square&logo=sanofi&logoColor=white" />
+<img alt="Raytheon" src="https://img.shields.io/badge/Raytheon-444444?style=flat-square" />
+<img alt="US Air Force" src="https://img.shields.io/badge/US%20Air%20Force-00308F?style=flat-square" />
+<img alt="AB Mauri" src="https://img.shields.io/badge/AB%20Mauri-555555?style=flat-square" />
+</p>
+
+<sub>Selected organizations served through engineering leadership, client engagements and product delivery.</sub>
+
 ## Featured project
 
 ### [Discord to AI Agent](https://github.com/bivasb/discord-to-ai-agent)
@@ -44,6 +65,7 @@ Much of this work was delivered on behalf of clients under their own brands, bri
 
 - **Boeing:** Led teams building augmented reality experiences for the Boeing Centennial and international aerospace showcases, including Farnborough.
 - **T-Mobile:** Delivered a flagship augmented reality experience supporting the nationwide 5G launch roadshow.
+- **Shell:** Delivered an immersive virtual reality experience that toured international markets, including Dubai and Singapore.
 - **Enterprise innovation:** Delivered AR, VR and emerging technology solutions across aerospace, telecommunications, healthcare, manufacturing and media.
 
 ## Selected engineering impact
