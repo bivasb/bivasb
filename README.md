@@ -6,6 +6,8 @@ Agentic AI · Enterprise AI Architecture · Applied Machine Learning · Open Sou
 
 I'm a technology entrepreneur, AI architect and hands-on engineer with 27 years of experience building products across aerospace, enterprise software, immersive technology and artificial intelligence.
 
+Throughout my career, I've worked at the frontier of emerging technology, turning new capabilities into real products and business outcomes. From mission-critical aerospace and immersive AR/VR experiences to applied machine learning and agentic AI, my approach has been to learn, build and deliver.
+
 Today I build agentic systems that perform useful work with measurable outcomes, deterministic safeguards and human oversight.
 
 ## Featured project
@@ -33,6 +35,16 @@ An open-source Chrome extension connecting Discord messages to AI agents, starti
 - Agentic AI: MCP, A2A, LangGraph, retrieval, evaluation and human review.
 - Quantitative finance: options analytics, neural networks, backtesting and risk-controlled trading workflows.
 - AI economics: model selection, cost efficiency and production architecture.
+
+## Global brands. Emerging technology. Real-world delivery.
+
+I've led engineering teams delivering emerging technology solutions for Fortune 100 companies, global brands and government organizations, including Boeing, Apple, GE, T-Mobile, Sanofi, AB Mauri, Mattel, ESPN and the US Air Force.
+
+Much of this work was delivered on behalf of clients under their own brands, bringing new technologies to market through flagship products, immersive experiences and international showcases.
+
+- **Boeing:** Led teams building augmented reality experiences for the Boeing Centennial and international aerospace showcases, including Farnborough.
+- **T-Mobile:** Delivered a flagship augmented reality experience supporting the nationwide 5G launch roadshow.
+- **Enterprise innovation:** Delivered AR, VR and emerging technology solutions across aerospace, telecommunications, healthcare, manufacturing and media.
 
 ## Selected engineering impact
 
