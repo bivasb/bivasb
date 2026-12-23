@@ -1,10 +1,10 @@
 # Bibhash Biswas
 
-### Building at the intersection of AI, software engineering and financial markets.
+### Building AI systems that turn engineering into business value.
 
-Agentic AI · Applied Machine Learning · Quantitative Finance · Open Source
+Agentic AI · Enterprise AI Architecture · Applied Machine Learning · Open Source
 
-I'm an independent product builder and software architect with 27 years of engineering experience, from flight-critical aerospace systems to enterprise cloud platforms and production AI.
+I'm a technology entrepreneur, AI architect and hands-on engineer with 27 years of experience building products across aerospace, enterprise software, immersive technology and artificial intelligence.
 
 Today I build agentic systems that perform useful work with measurable outcomes, deterministic safeguards and human oversight.
 
@@ -38,11 +38,11 @@ An open-source Chrome extension connecting Discord messages to AI agents, starti
 
 - Transformed a proprietary animation suite into a licensable multi-tenant SaaS platform deployed at Mattel and ESPN.
 - Led technology across production, product, infrastructure and data teams spanning the US and Asia.
-- Built an AI pronunciation pipeline that saved 24–32 hours of manual review per production project, and led a custom CNN style-transfer initiative for animation.
+- Reengineered animation production workflows using fine-tuned language models and custom computer vision, automating labor-intensive pronunciation review and developing AI-powered colorization for episodic content.
 - Led the multi-year engineering engagement for Apple's visitor center AR application, supporting iOS 12 through iOS 17.
 - Built government RFP retrieval and matching systems that reduced the matching cycle from weeks to hours.
-- Built a real-time ML prediction backend for Google Stadia through a third-party contractor, and architected HIPAA-compliant AWS clinical-trial infrastructure.
-- Developed mission-critical aerospace software, including onboard data-transfer algorithms and Airbus A380 subsystem verification.
+- Engineered real-time machine learning infrastructure for Google Stadia and secure, HIPAA-compliant cloud infrastructure for clinical trials.
+- Engineered mission-critical aerospace systems, from military aircraft and UAVs to Airbus A380 subsystem verification.
 
 ## What I'm building now
 
@@ -54,14 +54,16 @@ My engineering philosophy: start with the business requirement, choose the right
 
 Author of *The Clear Codebase: Designing Software for AI Agents*, a forthcoming chapter from Bentham Science Publishers.
 
-Author of the upcoming book *Enterprise AI Transformation That Pays Off*, scheduled for March 30, 2027.
+Author of the upcoming book *Enterprise AI Transformation*, scheduled for March 30, 2027.
 
 Scheduled speaker at the LA CTO Forum, February 12, 2027, on practical AI-enabled business transformation.
 
 Certified SCORE business mentor. M.S. in Computer Science, Arizona State University; Regents Scholar.
 
-## Beyond technology
+## Entrepreneurial ventures
 
-Arizona Filmmaker of the Year (2008). Directed a feature film and co-produced three feature films, with international distribution. My short films have won more than 13 awards.
+- **Naksha:** Founder of an agentic AI platform for financial markets.
+- **Niv Software:** Founded an independent software engineering and technology consulting firm delivering cloud, machine learning and enterprise solutions.
+- **Film production:** Founded and operated a production company in Phoenix, delivering internationally distributed feature films. Named Arizona Filmmaker of the Year in 2008.
 
-[AskNaksha](https://asknaksha.com) · [LinkedIn](https://linkedin.com/in/bivasbiswas) · [X](https://x.com/asknaksha)
+[LinkedIn](https://linkedin.com/in/bivasbiswas)
