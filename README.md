@@ -13,20 +13,20 @@ Today I build agentic systems that perform useful work with measurable outcomes,
 ### Selected client & project experience
 
 <p>
-<img alt="Apple" src="https://img.shields.io/badge/Apple-000000?style=flat-square&logo=apple&logoColor=white" />
-<img alt="Boeing" src="https://img.shields.io/badge/Boeing-1D439C?style=flat-square&logo=boeing&logoColor=white" />
-<img alt="Microsoft" src="https://img.shields.io/badge/Microsoft-555555?style=flat-square&logo=microsoft&logoColor=white" />
-<img alt="Shell" src="https://img.shields.io/badge/Shell-B47700?style=flat-square&logo=shell&logoColor=white" />
-<img alt="Google" src="https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white" />
-<img alt="Mattel" src="https://img.shields.io/badge/Mattel-D71920?style=flat-square" />
-<img alt="T-Mobile" src="https://img.shields.io/badge/T--Mobile-E20074?style=flat-square&logo=tmobile&logoColor=white" />
+<a href="https://www.apple.com"><img alt="Apple" src="https://img.shields.io/badge/Apple-000000?style=flat-square&logo=apple&logoColor=white" /></a>
+<a href="https://www.boeing.com"><img alt="Boeing" src="https://img.shields.io/badge/Boeing-1D439C?style=flat-square&logo=boeing&logoColor=white" /></a>
+<a href="https://www.microsoft.com"><img alt="Microsoft" src="https://img.shields.io/badge/Microsoft-555555?style=flat-square&logo=microsoft&logoColor=white" /></a>
+<a href="https://www.shell.com"><img alt="Shell" src="https://img.shields.io/badge/Shell-B47700?style=flat-square&logo=shell&logoColor=white" /></a>
+<a href="https://www.google.com"><img alt="Google" src="https://img.shields.io/badge/Google-4285F4?style=flat-square&logo=google&logoColor=white" /></a>
+<a href="https://www.mattel.com"><img alt="Mattel" src="https://img.shields.io/badge/Mattel-D71920?style=flat-square" /></a>
+<a href="https://www.t-mobile.com"><img alt="T-Mobile" src="https://img.shields.io/badge/T--Mobile-E20074?style=flat-square&logo=tmobile&logoColor=white" /></a>
 <br />
-<img alt="ESPN" src="https://img.shields.io/badge/ESPN-D00000?style=flat-square" />
-<img alt="GE" src="https://img.shields.io/badge/GE-005EB8?style=flat-square" />
-<img alt="Sanofi" src="https://img.shields.io/badge/Sanofi-6534A4?style=flat-square&logo=sanofi&logoColor=white" />
-<img alt="Raytheon" src="https://img.shields.io/badge/Raytheon-444444?style=flat-square" />
-<img alt="US Air Force" src="https://img.shields.io/badge/US%20Air%20Force-00308F?style=flat-square" />
-<img alt="AB Mauri" src="https://img.shields.io/badge/AB%20Mauri-555555?style=flat-square" />
+<a href="https://www.espn.com"><img alt="ESPN" src="https://img.shields.io/badge/ESPN-D00000?style=flat-square" /></a>
+<a href="https://www.ge.com"><img alt="GE" src="https://img.shields.io/badge/GE-005EB8?style=flat-square" /></a>
+<a href="https://www.sanofi.com"><img alt="Sanofi" src="https://img.shields.io/badge/Sanofi-6534A4?style=flat-square&logo=sanofi&logoColor=white" /></a>
+<a href="https://www.rtx.com/raytheon"><img alt="Raytheon" src="https://img.shields.io/badge/Raytheon-444444?style=flat-square" /></a>
+<a href="https://www.af.mil"><img alt="US Air Force" src="https://img.shields.io/badge/US%20Air%20Force-00308F?style=flat-square" /></a>
+<a href="https://www.abmauri.com"><img alt="AB Mauri" src="https://img.shields.io/badge/AB%20Mauri-555555?style=flat-square" /></a>
 </p>
 
 <sub>Selected organizations served through engineering leadership, client engagements and product delivery.</sub>
