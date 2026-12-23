@@ -12,11 +12,11 @@ Today I build agentic systems that perform useful work with measurable outcomes,
 
 ## Featured project
 
-### [Discord to AI Agent](https://github.com/bivasb/discord-automation-for-muse)
+### [Discord to AI Agent](https://github.com/bivasb/discord-to-ai-agent)
 
 An open-source Chrome extension connecting Discord messages to AI agents, starting with Muse.
 
-[![Message routing workflow](https://raw.githubusercontent.com/bivasb/discord-automation-for-muse/main/assets/workflow.svg)](https://github.com/bivasb/discord-automation-for-muse)
+[![Message routing workflow](https://raw.githubusercontent.com/bivasb/discord-to-ai-agent/main/assets/workflow.svg)](https://github.com/bivasb/discord-to-ai-agent)
 
 ## Explore the portfolio
 
