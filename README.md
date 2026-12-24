@@ -43,6 +43,7 @@ An open-source Chrome extension connecting Discord messages to AI agents, starti
 
 | Project | Focus |
 | --- | --- |
+| [Ticker Gossip](https://github.com/bivasb/ticker-gossip) | Multi-agent financial research with LangGraph, A2A, GPT-5 nano and Streamlit |
 | [Pairs Trader](https://github.com/bivasb/pairs-trader) | Statistical arbitrage and ML |
 | [Codebase Time Machine](https://github.com/bivasb/codebase_time_machine) | AI-assisted Git history analysis |
 | [Multi-Agent Workshop](https://github.com/bivasb/multi-agent-workshop) | Sequential and hierarchical agent orchestration |
